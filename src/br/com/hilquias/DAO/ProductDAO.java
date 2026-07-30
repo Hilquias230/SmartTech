@@ -26,7 +26,7 @@ public class ProductDAO {
     }
 
     public void listProduct() throws SQLException {
-        List<Product> lista = new ArrayList<>();
+        List<Product> list = new ArrayList<>();
 
         String sql = "SELECT * FROM product";
 
@@ -46,7 +46,7 @@ public class ProductDAO {
 
             System.out.println(product);
 
-            lista.add(product);
+            list.add(product);
         }
         rs.close();
         ps.close();
@@ -63,18 +63,16 @@ public class ProductDAO {
 
         if (rs.next()) {
             Product product = new Product();
-            System.out.println(rs.getString("id"));
-            System.out.println(rs.getString("name"));
-            System.out.println(rs.getString("brand"));
-            System.out.println(rs.getString("category"));
-            System.out.println(rs.getString("price"));
-            System.out.println(rs.getString("stock"));
-            System.out.println(rs.getString("vendor"));
+            product.setId(rs.getInt("id"));
+            product.setName(rs.getString("name"));
+            product.setBrand(rs.getString("brand"));
+            product.setCategory(rs.getString("category"));
+            product.setPrice(rs.getBigDecimal("price"));
+            product.setStock(rs.getInt("stock"));
+            product.setVendor(rs.getString("vendor"));
 
-            rs.close();
-            ps.close();
+            System.out.println(product);
 
-            return;
         }
 
         rs.close();

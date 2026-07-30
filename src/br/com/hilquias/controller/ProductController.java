@@ -13,29 +13,29 @@ public class ProductController {
     Scanner input = new Scanner(System.in);
 
     public void addProduct() throws SQLException {
-        System.out.println("NOME:");
+        System.out.print("NOME: ");
         String name = input.nextLine();
         product.setName(name);
 
-        System.out.println("MARCA:");
+        System.out.print("MARCA: ");
         String brand = input.nextLine();
         product.setBrand(brand);
 
-        System.out.println("CATEGORIA:");
+        System.out.print("CATEGORIA: ");
         String category = input.nextLine();
         product.setCategory(category);
 
-        System.out.println("PREÇO:");
+        System.out.print("PREÇO: ");
         double price = input.nextDouble();
         input.nextLine();
         product.setPrice(BigDecimal.valueOf(price));
 
-        System.out.println("ESTOQUE:");
+        System.out.print("ESTOQUE: ");
         int stock = input.nextInt();
         input.nextLine();
         product.setStock(stock);
 
-        System.out.println("FORNECEDOR:");
+        System.out.print("FORNECEDOR: ");
         String vendor = input.nextLine();
         product.setVendor(vendor);
 
@@ -47,40 +47,40 @@ public class ProductController {
     }
 
     public void viewProductID() throws SQLException {
-        System.out.println("DIGITE O ID:");
+        System.out.print("DIGITE O ID: ");
         int id = input.nextInt();
 
         dao.searchId(id);
     }
 
     public void modifyProduct() throws SQLException {
-        System.out.println("NOME:");
+        System.out.print("NOME:");
         String name = input.nextLine();
         product.setName(name);
 
-        System.out.println("MARCA:");
+        System.out.print("MARCA: ");
         String brand = input.nextLine();
         product.setBrand(brand);
 
-        System.out.println("CATEGORIA:");
+        System.out.print("CATEGORIA: ");
         String category = input.nextLine();
         product.setCategory(category);
 
-        System.out.println("PREÇO:");
+        System.out.print("PREÇO: ");
         double price = input.nextDouble();
         input.nextLine();
         product.setPrice(BigDecimal.valueOf(price));
 
-        System.out.println("ESTOQUE:");
+        System.out.print("ESTOQUE: ");
         int stock = input.nextInt();
         input.nextLine();
         product.setStock(stock);
 
-        System.out.println("FORNECEDOR:");
+        System.out.print("FORNECEDOR: ");
         String vendor = input.nextLine();
         product.setVendor(vendor);
 
-        System.out.println("DIGITE O ID DO PRODUTO QUE DESEJA MUDAR:");
+        System.out.print("DIGITE O ID DO PRODUTO QUE DESEJA MUDAR: ");
         int id = input.nextInt();
         input.nextLine();
         product.setId(id);
@@ -89,7 +89,7 @@ public class ProductController {
     }
 
     public void removeProduct() throws SQLException {
-        System.out.println("DIGITE O ID DO PRODUTO QUE DESEJA EXCLUIR:");
+        System.out.print("DIGITE O ID DO PRODUTO QUE DESEJA EXCLUIR: ");
         int id = input.nextInt();
         dao.deleteProduct(id);
     }

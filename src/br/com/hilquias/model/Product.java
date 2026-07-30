@@ -68,16 +68,14 @@ public class Product {
     private String vendor;
 
     public String toString() {
-        return """
-                ==========================
-                ID: %d
-                Nome: %s
-                Marca: %s
-                Categoria: %s
-                Preço: %s
-                Estoque: %d
-                Fornecedor: %s
-                ==========================
-                """.formatted(id, name, brand, category ,price, stock, vendor);
+        return ("==========================\n" +
+                "ID: %d\n" +
+                "Nome: %s\n" +
+                "Marca: %s\n" +
+                "Categoria: %s\n" +
+                "Preço: %s\n" +
+                "Estoque: %d\n" +
+                "Fornecedor: %s\n" +
+                "==========================\n").formatted(id, name, brand, category ,price, stock, vendor);
     }
 }

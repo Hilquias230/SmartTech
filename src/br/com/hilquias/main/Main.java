@@ -3,7 +3,7 @@ import java.sql.SQLException;
 import static br.com.hilquias.view.ProductView.productView;
 
 public class Main {
-    static void main() throws SQLException {
+    public static void main(String[] args) throws SQLException {
         productView();
     }
 }

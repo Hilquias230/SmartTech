@@ -1,7 +1,5 @@
 package br.com.hilquias.view;
-
 import br.com.hilquias.controller.ProductController;
-
 import java.sql.SQLException;
 import java.util.Scanner;
 
